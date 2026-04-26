@@ -3,10 +3,91 @@
   <head>
     <title>My Page</title>
       <script src="https://cdn.tailwindcss.com"></script>
+      <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;    
+        }
+
+
+          * {
+            box-sizing: border-box;
+          }
+
+        .bg-image {
+          /* The image used */
+          background-image: url(https://shorturl.at/wGdrf);
+          
+          /* Add the blur effect */
+          filter: blur(8px);
+          -webkit-filter: blur(8px);
+          
+          /* Full height */
+          height: 100%; 
+          
+          /* Center and scale the image nicely */
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: cover;
+        }
+
+        img {
+          max-width: 100%;
+          height: auto;
+          margin-bottom: 50px;
+        }
+
+        img {
+          border-radius: 30px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        a {
+          color: #3b82f6;
+          text-decoration: none;
+          border: 4px dotted #3b82f6;
+          background-color: #3b82f6;
+          border-radius: 2px;
+          padding: 0.5rem 1rem;
+          transition: background-color 0.3s ease;
+        }
+
+        a:hover {
+            background-color: #eb24ebeb;
+            border-color: #eb24eb;
+            transition: border-color 0.3s ease;
+          }
+
+            .bg-text {
+                background-color: rgb(0,0,0); /* Fallback color */
+                background-color: rgba(0,0,0, 0.4); /* Black w/opacity/see-through */
+                color: white;
+                font-weight: bold;
+                border: 3px solid #f1f1f1;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                z-index: 2;
+                width: 80%;
+                padding: 20px;
+                text-align: center;
+                }
+      </style>
   </head>   
-<body class="text-center bg-yellow-100">
-  <h1 class="text-blue-500">Panos Tsakiropoulos</h1>
-  <p>Hello World! I love Bees!</p>
-    <img class="w-64" src="https://shorturl.at/Y7Kjg" width="400" alt="A cute Bee!">
+  <body class="text-center">
+  
+  <div class="bg-image"></div>
+
+   <div class="bg-text">
+      <h1 class="text-blue-500">Panos Tsakiropoulos</h1>
+      
+      <p>Hello World! I love Bees!</p>
+    
+      <img class="w-64 mx-auto block" src="https://shorturl.at/Y7Kjg" width="400" alt="A cute Bee!">
+
+      <a href ="https://macondo.hackclub.com/?ref=8UXYM">Join me in Macondo!!</a>
+</div>
 </body>
 </html>
